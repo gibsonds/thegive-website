@@ -50,8 +50,8 @@
     .hero-inner{min-height:100svh;position:relative;z-index:1;display:grid;grid-template-columns:1.5fr .5fr;align-items:end;padding:160px 0 56px}
     .kicker{display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:600}
     .kicker:before{content:"";width:42px;height:1px;background:currentColor}
-    h1{font-family:var(--serif);font-weight:400;font-size:clamp(82px,15vw,230px);letter-spacing:-.065em;line-height:.72;margin:38px 0 58px;max-width:6ch}
-    h1 em{font-weight:400;color:var(--acid)}
+    .hero-mark{width:min(100%,570px);margin:24px 0 32px;background:#fdfdfd;border-radius:3px;overflow:hidden}
+    .hero-mark img{display:block;width:100%;height:auto}
     .hero-copy{max-width:550px;font-size:clamp(18px,2vw,25px);line-height:1.35}
     .hero-side{justify-self:end;align-self:end;width:220px;border-top:1px solid rgba(255,255,255,.4);padding-top:18px;font-size:13px;text-transform:uppercase;letter-spacing:.1em}
     .hero-side strong{display:block;font-family:var(--serif);font-size:36px;line-height:1;text-transform:none;letter-spacing:0;margin-bottom:8px;color:var(--acid);font-weight:400}
@@ -154,7 +154,7 @@
       .shell{width:min(100% - 28px,1400px)}
       .nav-inner{height:72px}.nav-links{display:none}.menu{display:block}
       .hero-inner{grid-template-columns:1fr;padding-top:130px}.hero-side{justify-self:start;margin-top:50px}.scroll{display:none}
-      h1{font-size:clamp(78px,26vw,130px);margin-top:55px}
+      .hero-mark{width:min(100%,500px);margin-block:20px 24px}
       .section{padding:80px 0}.section-head,.release-grid,.story-grid,.film-grid,.footer-top{grid-template-columns:1fr;gap:42px}
       .section-head{margin-bottom:45px}.story-copy{padding-top:10px}.photo{min-height:460px}
       .track-list{grid-template-columns:1fr}
@@ -184,7 +184,7 @@
       <div class="hero-inner shell">
         <div>
           <div class="kicker">Fairfield County, Connecticut</div>
-          <h1 id="the-give">The <em>Give</em></h1>
+          <h1 id="the-give" class="hero-mark"><img src="assets/the-give-logo-sarah.jpg" alt="The Give" width="1536" height="1024" fetchpriority="high"></h1>
           <p class="hero-copy">Poetic storytelling. Soulful vocals. Melodic rock with something real at the center.</p>
         </div>
         <div class="hero-side"><strong>Back together.</strong>Four albums, remastered and streaming worldwide.</div>
