@@ -53,3 +53,12 @@ Before publishing, review the diff against the latest remote branch, run the com
 above, and visually compare desktop and mobile layouts with JavaScript on and off.
 The catalog covers the releases currently linked on the website, not a claim of a
 complete lifetime discography. It intentionally adds no cross-project identity links.
+
+## Website analytics
+
+Cloudflare Web Analytics is configured for the public canonical hostname
+`https://thegivect.com`. The small `web-analytics.js` loader avoids collecting
+visits from local or preview deployments; the public beacon identifier is not
+an authentication credential. The `www` URL redirects to the canonical site.
+No private rehearsal player or Charts application is instrumented. The beacon
+requires JavaScript; the static catalog and navigation remain available without it.
