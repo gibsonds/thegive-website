@@ -14,7 +14,7 @@ controls the web-display rights before public launch.
 
 - Replace the CSS-generated press-photo placeholder with a current band photograph.
 - Connect the mailing-list provider's tested hosted signup URL in `site-config.js` (see `MAILING-LIST-SETUP.md`).
-- Replace the provisional 2027 show row when a date and venue are confirmed.
+- Keep the announced show listing, hero callout and event metadata current.
 - Confirm final band-member credits and public-facing copy.
 
 See `PUNCH-LIST.md` for the complete band-review checklist and a Slack-ready version.
@@ -34,7 +34,7 @@ visual design, and newsletter integration remain in place.
   either source file. Do not edit the generated regions or catalog by hand.
 - `catalog.jsonld` describes the artist, four albums, and each album-specific recording.
   Distinct studio, acoustic, and live versions do not get merged just because their titles
-  match. Unverified dates, durations, ISRCs, member credits, and show events are omitted.
+  match. Unverified dates, durations, ISRCs and member credits are omitted. Confirmed show information is in a separate event block in the HTML, outside the generated recording catalog.
 - `robots.txt` advertises `sitemap.xml`, which lists the one canonical HTML page without
   anchor fragments or invented modification dates. This is crawler guidance, not access
   control or a content-use license.

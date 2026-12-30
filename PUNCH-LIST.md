@@ -25,11 +25,11 @@ Prototype review URL: https://gibsonds.github.io/thegive-website/
 - [x] Add the official YouTube channel URL.
 - [ ] Confirm the Spotify and Apple Music artist links currently used in the prototype.
 - [ ] Supply a favicon or approve creation of one from the band’s wordmark/artwork.
-- [ ] Choose an Open Graph sharing image for links posted to Slack, Facebook, and text messages.
+- [x] Use Sarah’s existing band logo as the Open Graph sharing image.
 
 ## Shows and contact
 
-- [ ] Replace the provisional “2027 / Fairfield County” listing with a confirmed show—or hide Shows until one is announced.
+- [x] Publish the January 23, 2027 Factory Underground Studio show details.
 - [ ] Confirm the public booking/press email address.
 - [x] Remove the prototype form that falsely confirmed email signups.
 - [ ] Choose a mailing-list provider, configure double opt-in and a valid campaign mailing address, then connect its hosted signup URL.
@@ -65,7 +65,7 @@ Prototype review URL: https://gibsonds.github.io/thegive-website/
 • Favicon and social-sharing image
 
 *Shows and contact*
-• Confirm a show listing or hide the section for now
+• January 23 Factory Underground Studio show listing published
 • Confirm booking/press email
 • Choose a mailing-list provider
 
