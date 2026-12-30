@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 test('announced event is visible without JavaScript and linked from hero',()=>{
-  assert.match(html, /class="hero-show"[\s\S]*?January 23 · 7 pm[\s\S]*?href="#factory-underground-2027"/);
+  assert.match(html, /class="hero-show"[\s\S]*?SEE US LIVE![\s\S]*?January 23 · 7 pm[\s\S]*?href="#factory-underground-2027"/);
   const event=html.match(/<article class="show-row" id="factory-underground-2027"[\s\S]*?<\/article>/)?.[0];
   assert.ok(event);
   for(const detail of ['Saturday · 2027','Jan 23','7 pm','Factory Underground Studio','16 Isaacs Street, Norwalk, CT 06850','$10 admission.','Refreshments will be served.']) assert.ok(event.includes(detail),detail);
